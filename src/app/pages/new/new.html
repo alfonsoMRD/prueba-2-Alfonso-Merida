@@ -1,0 +1,18 @@
+<h2>Nueva Serie</h2>
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+
+  <label>Título</label>
+  <input type="text" formControlName="title">
+
+  <label>Canal</label>
+  <input type="text" formControlName="channel">
+
+  <label>Rating</label>
+  <input type="number" formControlName="rating">
+
+  <button type="submit" [disabled]="form.invalid">
+    Crear
+  </button>
+
+</form>

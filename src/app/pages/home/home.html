@@ -1,0 +1,10 @@
+<h2>Listado de Series</h2>
+
+@for (serie of series; track serie._id) {
+<div>
+    <p><strong>Título:</strong> {{ serie.title }}</p>
+    <p><strong>Canal:</strong> {{ serie.channel }}</p>
+    <p><strong>Rating:</strong> {{ serie.rating }}</p>
+    <hr>
+</div>
+}

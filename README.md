@@ -1,3 +1,21 @@
+
+Explicación del servicio SeriesService
+
+El servicio SeriesService se encarga de comunicarse con la API externa donde están las series.
+Su función principal es separar la lógica de las peticiones HTTP del resto de la aplicación.
+
+Dentro del servicio se utiliza HttpClient para realizar las peticiones:
+
+Con el método getAll() se hace una petición GET para obtener el listado de series.
+
+Con el método create() se hace una petición POST para enviar una nueva serie a la API.
+
+De esta forma, los componentes no acceden directamente a la API, sino que utilizan el servicio. Esto hace que el código esté más organizado y sea más fácil de mantener.
+
+El servicio está disponible en toda la aplicación gracias a providedIn: 'root', por lo que no es necesario registrarlo manualmente en ningún módulo.
+
+
+
 # Ejercicio2Trimestre
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.6.

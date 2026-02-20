@@ -1,0 +1,9 @@
+footer {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
